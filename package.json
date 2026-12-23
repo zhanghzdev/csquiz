@@ -2,7 +2,7 @@
   "name": "csquiz",
   "productName": "计概刷题",
   "version": "1.0.0",
-  "description": "计算机科学及智能技术概论 刷题",
+  "description": "仅适用于本校《计算机科学及智能技术概论》课程的刷题工具",
   "author": "zhanghzdev",
   "license": "MIT",
   "main": "main.js",
