@@ -1,0 +1,18 @@
+# 依赖与构建产物
+node_modules/
+发布/
+release/
+
+# 本机运行数据（不要提交）
+data/state.json
+data/*.tmp
+backgrounds/
+
+# 开发备份与日志
+备份/
+*.log
+
+# 系统 / 编辑器
+Thumbs.db
+desktop.ini
+.DS_Store

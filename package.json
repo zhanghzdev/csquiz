@@ -1,0 +1,63 @@
+{
+  "name": "csquiz",
+  "productName": "计概刷题",
+  "version": "1.0.0",
+  "description": "计算机科学及智能技术概论 刷题",
+  "author": "zhanghzdev",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack:dir": "electron-builder --win dir",
+    "pack:portable": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.csquiz.app",
+    "productName": "计概刷题",
+    "directories": {
+      "output": "发布"
+    },
+    "files": [
+      "计概刷题.html",
+      "main.js",
+      "preload.js",
+      "icon.png",
+      "icon.ico",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "data",
+        "to": "default-bank",
+        "filter": [
+          "question-bank.json",
+          "question-bank.js"
+        ]
+      }
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "计概刷题-${version}.exe"
+    }
+  }
+}
