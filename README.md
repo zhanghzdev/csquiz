@@ -12,12 +12,12 @@
 
 | 版本 | 下载文件 | 适用平台 |
 | --- | --- | --- |
-| EXE 便携版 | `计概刷题-1.0.0.exe` | Windows 10 / 11（x64） |
-| HTML 网页版 | `计概刷题-html-v1.0.0.zip` | Windows / macOS，Edge / Chrome |
+| EXE 便携版 | `csquiz-1.0.0.exe` | Windows 10 / 11（x64） |
+| HTML 网页版 | `csquiz-html-v1.0.0.zip` | Windows / macOS，Edge / Chrome |
 
 ### EXE 便携版
 
-1. 把 `计概刷题-1.0.0.exe` 放到一个可写的文件夹（桌面、文档等；不要放 `C:\Program Files`），双击运行。
+1. 把 `csquiz-1.0.0.exe` 放到一个可写的文件夹（桌面、文档等；不要放 `C:\Program Files`），双击运行。
 2. 首次启动会自动在 exe 同级创建 `data/` 与 `backgrounds/`，并写入初始化存档。
 3. 进度、设置保存在 `data/state.json`，背景图保存在 `backgrounds/`；整个文件夹可以直接拷走。
 4. 程序未签名，Windows 首次运行可能提示“已保护你的电脑”：点“更多信息” → “仍要运行”。
@@ -25,7 +25,7 @@
 
 ### HTML 网页版
 
-1. 解压 `计概刷题-html-v1.0.0.zip`，保持文件夹内结构不变：
+1. 解压 `csquiz-html-v1.0.0.zip`，保持文件夹内结构不变：
 
    ```
    计概刷题-html-v1.0.0/

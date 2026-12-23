@@ -23,5 +23,5 @@
 
 ### 下载
 
-- `计概刷题-1.0.0.exe` — Windows 10 / 11 x64 便携版（单文件，首次启动在 exe 旁生成 data / backgrounds）
-- `计概刷题-html-v1.0.0.zip` — HTML 网页版（解压后双击 `计概刷题.html`，用 Edge / Chrome 打开）
+- `csquiz-1.0.0.exe` — Windows 10 / 11 x64 便携版（单文件，首次启动在 exe 旁生成 data / backgrounds）
+- `csquiz-html-v1.0.0.zip` — HTML 网页版（解压后双击 `计概刷题.html`，用 Edge / Chrome 打开）
