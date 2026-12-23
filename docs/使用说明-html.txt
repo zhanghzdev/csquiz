@@ -1,0 +1,12 @@
+计概刷题 · HTML 网页版
+
+1. 这个文件夹里的文件要放在一起，不要只把「计概刷题.html」单独拷走：
+     计概刷题.html
+     icon.png
+     data\question-bank.js
+     data\question-bank.json
+2. 双击「计概刷题.html」，用 Edge 或 Chrome 打开。
+3. 进度和设置保存在当前浏览器里（localStorage）：换浏览器、换电脑或清除站点数据会丢失。
+4. 更新题库：设置 → 数据 → 题库 → 更新题库 → 选择新的 .json。
+   浏览器会提示「保存到 data 文件夹」，请选中本文件夹里的 data（或直接选本文件夹，会自动创建 data）。
+5. data 文件夹必须和「计概刷题.html」在同一级目录，否则会提示「题库加载失败」。
